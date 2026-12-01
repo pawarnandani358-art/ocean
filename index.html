@@ -80,7 +80,12 @@ body{
  border:4px solid var(--warning);
  box-shadow:var(--glow);
 }
-.logo img{width:100%;height:100%;object-fit:cover}
+.logo img{
+ display:block;
+ width:100%;
+ height:100%;
+ object-fit:cover;
+}
 
 h1{
  font-size:30px;
@@ -195,12 +200,12 @@ h1{
 <div class="content">
 
 <div class="logo">
-<img id="logo-img" src="#" style="display:none;width:100%;height:100%;object-fit:cover;">
+<img id="logo-img" src="#" alt="Oceans of Profit logo" style="display:none;width:100%;height:auto;object-fit:contain;">
 <img id="fallback-img" src="https://via.placeholder.com/110x110/1e2937/64748b?text=TS" style="display:none;">
 </div>
 
-<h1 id="page-title">Ocean Of Profit</h1>
-<p class="tagline">Ocean Of Profit</p>
+<h1 id="page-title">TRADE WITH Sankhat</h1>
+<p class="tagline">Powered by Sankhat Learning</p>
 
 <a id="join-btn" href="#" class="btn" target="_blank">
 🚀 Join Free Learning Community
@@ -272,9 +277,9 @@ Educational Platform © 2025
 
 <script>
 const CONFIG={
- name:"Ocean Of Profit",
- logo:"images (13).jpeg",
- telegram:"https://t.me/+q2B6X_LDnC00YzQ9",
+ name:"Trade With Sankhat",
+ logo:"images/logo.png",
+ telegram:"https://t.me/+bPFsCEDVNAg2MzA9",
  buttonText:"🚀 Join Free Learning Community"
 };
 
